@@ -1,0 +1,32 @@
+class Solution {
+public:
+    ListNode* rotateRight(ListNode* head, int k) {
+        ListNode * d = new ListNode (-1);
+        ListNode * slow = head;
+        ListNode * fast = head;
+        ListNode * temp= head ;
+int size = 0;
+while(temp!=NULL){
+    size++;
+    temp=temp->next;
+}
+if(size==0) return NULL;
+int z = k;
+if(k>=size )z = k%size;
+        for(int i = 0 ; i<z ; i++){
+            fast=fast->next;
+        }
+        while(fast->next!=NULL){
+            slow=slow->next;
+            fast=fast->next;
+        }
+        d->next=slow->next;
+        slow->next=NULL;
+        ListNode* t = d;
+        while(t->next!=NULL){
+            t=t->next;
+        }
+        t->next=head;
+return d->next;
+    }
+};
