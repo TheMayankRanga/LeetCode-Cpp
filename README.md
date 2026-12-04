@@ -1,6 +1,17 @@
-# LeetCode 101
+# LeetCode-Cpp
 
-LeetCode solutions written in C++.
+A curated collection of C++ solutions for LeetCode and coding interview problems.
+
+## Highlights
+
+- Clear implementations across arrays, matrices, linked lists, recursion, sorting, and searching
+- C++ standard-library solutions
+- Problem names aligned with filenames for quick browsing
+- A growing record of consistent DSA practice
+
+## Topics Covered
+
+`Arrays` `Binary Search` `Linked Lists` `Recursion` `Sorting` `Strings` `Matrices`
 
 ## Solutions
 
